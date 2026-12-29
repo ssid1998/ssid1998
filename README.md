@@ -32,8 +32,8 @@
         <img src="https://raw.githubusercontent.com/ssid1998/gist/main/assets/notes-dark.png" alt="gist meeting notetaker screenshot" />
       </a>
       <p align="center">
-        <strong><a href="https://github.com/ssid1998/gist">gist</a></strong> — macOS meeting notetaker (SwiftUI + Docker).<br>
-        Audio-only call capture, sandboxed on-device Whisper/MLX transcription, Postgres storage, and read-only localhost MCP access.
+        <strong><a href="https://github.com/ssid1998/gist">gist</a></strong> — Local-first macOS meeting notetaker.<br>
+        Joins calls audio-only, transcribes privately on your Mac, writes transcript-linked notes, and lets AI agents read meetings safely.
       </p>
     </td>
     <td width="50%" valign="top">
@@ -41,8 +41,8 @@
         <img src="https://raw.githubusercontent.com/ssid1998/holen/main/assets/holen-dark.png" alt="holen download manager screenshot" />
       </a>
       <p align="center">
-        <strong><a href="https://github.com/ssid1998/holen">holen</a></strong> — Native macOS download manager (SwiftUI + MV3 + CLI).<br>
-        Range-based HTTP/S transfers, token-authenticated local bridge, deterministic routing rules, previewed Folder Tidy, and a JSONL Undo journal.
+        <strong><a href="https://github.com/ssid1998/holen">holen</a></strong> — Native macOS download manager &amp; organizer.<br>
+        Fast parallel downloads, automatic sorting with offline rules and optional on-device AI, preview before moving, and one-click Undo.
       </p>
     </td>
   </tr>
@@ -52,17 +52,17 @@
 
 ## Selected Projects
 
-| Project | Domain | Implementation | Stack |
+| Project | Domain | What it does | Stack |
 | --- | --- | --- | --- |
-| [**gist**](https://github.com/ssid1998/gist) | Systems / Speech | Docker gateway (`127.0.0.1:8056`), audio-only Chromium bot, `sandbox-exec` (`no-network.sb`) MLX STT, Postgres, and GET-only MCP server. | SwiftUI · Docker · MLX · Postgres |
-| [**holen**](https://github.com/ssid1998/holen) | macOS / Networking | Multi-connection HTTP/S engine, authenticated local bridge (`127.0.0.1:47832`), Chromium MV3 extension, CLI helper, and JSONL Undo log. | Swift · SwiftUI · JS (MV3) |
-| [**LocalLingo**](https://github.com/ssid1998/LocalLingo) | Local Speech / NLP | End-to-end local German voice tutor chaining speech recognition, LLM grammar feedback, TTS output, and SQLite session tracking. | Python · Ollama · SQLite |
-| [**CPI Forecasting Germany**](https://github.com/ssid1998/CPI-Forecasting-Germany) | Econometrics | Compares ARIMA, ETS, and SARIMA on Germany's CPI over a 24-month out-of-sample holdout with a Streamlit monitoring view. | Python · statsmodels · Streamlit |
-| [**Credit Risk Time Series**](https://github.com/ssid1998/credit-risk-time-series) | Risk Modeling | Time-series credit risk modeling comparing classical statistical baselines against ML approaches. | Python · scikit-learn |
-| [**Banking Term Deposit Prediction**](https://github.com/ssid1998/banking-term-deposit-prediction) | Classification | Supervised classification pipeline predicting customer subscription to retail banking term deposits. | Python · scikit-learn |
-| [**BetterPrompt**](https://github.com/ssid1998/BetterPrompt) | LLM Evaluation | Lightweight tooling to inspect, critique, and iteratively refine prompts before production use. | Python · LLMs |
-| [**Strava Analytics + Local AI**](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant) | Analytics | Activity data exploration pipeline paired with a local LLM interface for training queries. | Python · Local LLM |
-| [**Jetson License Plate System**](https://github.com/ssid1998/jetson-license-plate-entry-exit-system) | Edge CV | Automated vehicle entry–exit detection and logging using YOLOv8 and TensorRT on Jetson Nano. | Python · YOLOv8 · TensorRT |
+| [**gist**](https://github.com/ssid1998/gist) | Local-First AI | Joins calls audio-only, transcribes privately on your Mac, writes structured notes linked to the transcript, and connects read-only to AI agents. | SwiftUI · Docker · MLX · MCP |
+| [**holen**](https://github.com/ssid1998/holen) | macOS App / Tools | Download manager that sorts new files into folders using offline rules or optional on-device AI, with a preview step and one-click Undo. | Swift · SwiftUI · JS (MV3) |
+| [**LocalLingo**](https://github.com/ssid1998/LocalLingo) | Local-First AI | Local German voice tutor combining speech recognition, AI grammar feedback, spoken replies, and progress tracking. | Python · Ollama · SQLite |
+| [**BetterPrompt**](https://github.com/ssid1998/BetterPrompt) | AI Workflows | Tooling to review, test, and refine prompts for multi-step agentic workflows before relying on them. | Python · LLMs |
+| [**CPI Forecasting Germany**](https://github.com/ssid1998/CPI-Forecasting-Germany) | Finance / Forecasting | Forecasts Germany's inflation (CPI) with ARIMA, ETS, and SARIMA over a 2-year holdout, with a live Streamlit dashboard. | Python · statsmodels · Streamlit |
+| [**Credit Risk Time Series**](https://github.com/ssid1998/credit-risk-time-series) | Risk Analytics | Predicts credit risk trends over time, comparing traditional statistical models against machine learning. | Python · scikit-learn |
+| [**Banking Term Deposit Prediction**](https://github.com/ssid1998/banking-term-deposit-prediction) | Finance / ML | Predicts which retail banking customers are likely to subscribe to term deposits. | Python · scikit-learn |
+| [**Strava Analytics + Local AI**](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant) | Analytics / AI | Explores personal fitness data with a local-first AI assistant that answers questions and summarizes trends. | Python · Local LLM |
+| [**Jetson License Plate System**](https://github.com/ssid1998/jetson-license-plate-entry-exit-system) | Edge AI / CV | Automatically reads license plates and logs vehicle entry/exit times on a Jetson Nano. | Python · YOLOv8 · TensorRT |
 
 ---
 
