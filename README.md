@@ -5,7 +5,7 @@
 
 Focused on **financial analytics, time-series forecasting, and applied AI systems**.
 
-I build practical data products, local AI tools, and multi-step agentic workflows that turn complex inputs into useful decisions, from forecasting inflation and financial risk to shipped macOS/mobile apps and automated pipelines.
+I build practical data products, local AI tools, and multi-step agentic workflows that turn complex inputs into useful decisions, from forecasting inflation and financial risk to shipped macOS apps and automated pipelines.
 
 ## Focus areas
 
@@ -45,9 +45,6 @@ I build practical data products, local AI tools, and multi-step agentic workflow
 
 - [holen](https://github.com/ssid1998/holen)  
   Smart macOS download manager and Downloads organizer (SwiftUI + Manifest V3 browser extension + CLI) with offline-first routing rules, undo journaling, and optional on-device Apple Intelligence.
-
-- [openGym](https://github.com/ssid1998/openGym)  
-  Open-source gym and body-weight tracker for iPhone, Apple Watch, and Android.
 
 - [BetterPrompt](https://github.com/ssid1998/BetterPrompt)  
   Tooling to review and improve AI prompts.
