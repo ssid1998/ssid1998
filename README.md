@@ -54,15 +54,15 @@
 
 | Project | Domain | What it does | Stack |
 | --- | --- | --- | --- |
-| [**gist**](https://github.com/ssid1998/gist) | Local-First AI | Joins calls audio-only, transcribes privately on your Mac, writes structured notes linked to the transcript, and connects read-only to AI agents. | SwiftUI · Docker · MLX · MCP |
-| [**holen**](https://github.com/ssid1998/holen) | macOS App / Tools | Download manager that sorts new files into folders using offline rules or optional on-device AI, with a preview step and one-click Undo. | Swift · SwiftUI · JS (MV3) |
-| [**LocalLingo**](https://github.com/ssid1998/LocalLingo) | Local-First AI | Local German voice tutor combining speech recognition, AI grammar feedback, spoken replies, and progress tracking. | Python · Ollama · SQLite |
-| [**BetterPrompt**](https://github.com/ssid1998/BetterPrompt) | AI Workflows | Tooling to review, test, and refine prompts for multi-step agentic workflows before relying on them. | Python · LLMs |
-| [**CPI Forecasting Germany**](https://github.com/ssid1998/CPI-Forecasting-Germany) | Finance / Forecasting | Forecasts Germany's inflation (CPI) with ARIMA, ETS, and SARIMA over a 2-year holdout, with a live Streamlit dashboard. | Python · statsmodels · Streamlit |
-| [**Credit Risk Time Series**](https://github.com/ssid1998/credit-risk-time-series) | Risk Analytics | Predicts credit risk trends over time, comparing traditional statistical models against machine learning. | Python · scikit-learn |
-| [**Banking Term Deposit Prediction**](https://github.com/ssid1998/banking-term-deposit-prediction) | Finance / ML | Predicts which retail banking customers are likely to subscribe to term deposits. | Python · scikit-learn |
-| [**Strava Analytics + Local AI**](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant) | Analytics / AI | Explores personal fitness data with a local-first AI assistant that answers questions and summarizes trends. | Python · Local LLM |
-| [**Jetson License Plate System**](https://github.com/ssid1998/jetson-license-plate-entry-exit-system) | Edge AI / CV | Automatically reads license plates and logs vehicle entry/exit times on a Jetson Nano. | Python · YOLOv8 · TensorRT |
+| [**gist**](https://github.com/ssid1998/gist) | Local-First AI | Audio-only meeting notetaker with on-device transcription and read-only agent access. | SwiftUI · Docker · MLX · MCP |
+| [**holen**](https://github.com/ssid1998/holen) | macOS App | Download manager that sorts files with offline rules, AI, and Undo. | Swift · SwiftUI · JS (MV3) |
+| [**LocalLingo**](https://github.com/ssid1998/LocalLingo) | Local-First AI | Local German voice tutor with speech recognition, feedback, and progress tracking. | Python · Ollama · SQLite |
+| [**BetterPrompt**](https://github.com/ssid1998/BetterPrompt) | AI Workflows | Tooling to review and refine prompts for multi-step agentic workflows. | Python · LLMs |
+| [**CPI Forecasting Germany**](https://github.com/ssid1998/CPI-Forecasting-Germany) | Finance | Forecasts Germany's inflation (ARIMA, ETS, SARIMA) with a Streamlit dashboard. | Python · statsmodels · Streamlit |
+| [**Credit Risk Time Series**](https://github.com/ssid1998/credit-risk-time-series) | Risk Analytics | Models credit risk over time using statistical and ML approaches. | Python · scikit-learn |
+| [**Banking Term Deposit Prediction**](https://github.com/ssid1998/banking-term-deposit-prediction) | Finance / ML | Predicts customer subscription to retail banking term deposits. | Python · scikit-learn |
+| [**Strava Analytics + Local AI**](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant) | Analytics / AI | Explores personal fitness data through a local-first AI assistant. | Python · Local LLM |
+| [**Jetson License Plate System**](https://github.com/ssid1998/jetson-license-plate-entry-exit-system) | Edge AI / CV | Reads license plates and logs vehicle entry/exit on Jetson Nano. | Python · YOLOv8 · TensorRT |
 
 ---
 
