@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="314" viewBox="0 0 940 314">
+  <defs>
+    <style>
+      .bar-title { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; fill: #6e7681; }
+      .host { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 16px; font-weight: 700; fill: #58a6ff; }
+      .key { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #f0b429; }
+      .val { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; fill: #e6edf3; }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="938.5" height="312.5" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <line x1="1" y1="42" x2="939" y2="42" stroke="#30363d" stroke-width="1"/>
+  <circle cx="26" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="66" cy="21" r="6" fill="#27c93f"/>
+  <text x="470" y="25" text-anchor="middle" class="bar-title">ssid1998 — profile</text>
+  <text x="36" y="78" class="host">ssid1998@github</text><text x="904" y="78" text-anchor="end" class="bar-title">Dec 2026</text><line x1="36" y1="92" x2="904" y2="92" stroke="#30363d" stroke-width="1"/><text x="36" y="122" class="key">Role:</text><text x="116" y="122" class="val">Finance &amp; Data Analytics</text><text x="36" y="147" class="key">Focus:</text><text x="116" y="147" class="val">Credit Risk · Time Series · Local Systems</text><text x="36" y="172" class="key">M.Eng.:</text><text x="116" y="172" class="val">BI &amp; Data Analytics (Emden/Leer)</text><text x="36" y="197" class="key">Erasmus:</text><text x="116" y="197" class="val">M.Sc. Finance (UEW Wrocław)</text><text x="36" y="222" class="key">Certs:</text><text x="116" y="222" class="val">CFA Level I Passed · Level II Candidate</text><text x="36" y="247" class="key">Work:</text><text x="116" y="247" class="val">Standard Chartered Bank · EY</text><line x1="466" y1="108" x2="466" y2="256" stroke="#30363d" stroke-width="1"/><text x="490" y="122" class="key">Paper:</text><text x="572" y="122" class="val">DocSense (CANA 2025 · 2nd Author)</text><text x="490" y="147" class="key">Stack:</text><text x="572" y="147" class="val">Python · SQL · Swift · MLX · Docker · SAP</text><text x="490" y="172" class="key">Uptime:</text><text x="572" y="172" class="val">5y 11m (since Jan 2021)</text><text x="490" y="197" class="key">Repos:</text><text x="572" y="197" class="val">14 public</text><text x="490" y="222" class="key">Email:</text><text x="572" y="222" class="val">hiressid@gmail.com</text><text x="490" y="247" class="key">LinkedIn:</text><text x="572" y="247" class="val">linkedin.com/in/ssid1998</text><rect x="36" y="278" width="32" height="8" rx="3" fill="#f0b429"/><rect x="74" y="278" width="32" height="8" rx="3" fill="#58a6ff"/><rect x="112" y="278" width="32" height="8" rx="3" fill="#3fb950"/><rect x="150" y="278" width="32" height="8" rx="3" fill="#bc8cff"/><rect x="188" y="278" width="32" height="8" rx="3" fill="#f778ba"/><rect x="226" y="278" width="32" height="8" rx="3" fill="#8b949e"/>
+</svg>
