@@ -1,13 +1,13 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile_v2_dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="profile_v2_light.svg" />
-    <img alt="Siddhanth Sharma — GitHub profile card" src="profile_v2_dark.svg" width="900" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile_v3_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile_v3_light.svg" />
+    <img alt="Siddhanth Sharma — GitHub profile card" src="profile_v3_dark.svg" width="900" />
   </picture>
 </p>
 
 <p align="center">
-  <strong>Finance &amp; Data Analytics</strong> · Econometric modeling, risk analytics, and local macOS software.
+  <strong>Finance, Analytics &amp; Applied AI</strong> · Econometric modeling, AI workflows, and local macOS software.
 </p>
 
 ---
