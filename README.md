@@ -1,70 +1,72 @@
-# Hi, I'm Siddhanth 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+    <img alt="Siddhanth Sharma — GitHub profile card" src="dark_mode.svg" width="880" />
+  </picture>
+</p>
 
-- 🎓 Master's in Finance (Erasmus exchange semester) at Wrocław University of Economics and Business.
-- 🎓 Master's student in Engineering Business Intelligence & Data Analytics at Hochschule Emden/Leer, Germany.
+<p align="center">
+  <strong>Finance, Analytics &amp; Applied AI</strong> · Building practical data products, local-first AI tools, and multi-step agentic workflows.
+</p>
 
-Focused on **financial analytics, time-series forecasting, and applied AI systems**.
+---
 
-I build practical data products, local AI tools, and multi-step agentic workflows that turn complex inputs into useful decisions, from forecasting inflation and financial risk to shipped macOS apps and automated pipelines.
+## Experience & Research
 
-## Focus areas
+| | Role / Publication | Highlight |
+| --- | --- | --- |
+| **Bank** | **Standard Chartered Bank** · Risk Analyst | Built authorization monitoring & policy changes (**+4% approved txns, +7% volume**); preventive fraud rules cut first-payment defaults by **35%**. |
+| **Consulting** | **Ernst & Young (EY)** · Associate Consultant | Implemented digital-payment security controls; automated Python/Excel reporting workflows (**−50% reporting time**). |
+| **Research** | **DocSense** · *CANA*, Vol. 32, No. 9s (2025) | Second author. Natural-language Q&A and summarization across documents, spreadsheets, CSV data, and YouTube videos. |
+| **Credentials** | **CFA Institute** | **CFA Level I Passed** · **Level II Candidate** · Bloomberg Market Concepts. |
 
-- Financial analytics and economic time-series forecasting
-- Generative AI, multi-step agentic workflows, automated pipelines, and evaluation loops
-- Local LLMs, speech-to-text pipelines, RAG, and AI-assisted analytics
-- Machine learning, model evaluation, monitoring, and edge AI
+---
 
-## Featured financial and AI projects
+## Shipped Local-First AI Apps
 
-### Financial analytics and forecasting
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ssid1998/gist">
+        <img src="https://raw.githubusercontent.com/ssid1998/gist/main/assets/notes-dark.png" alt="gist meeting notetaker screenshot" />
+      </a>
+      <p align="center">
+        <strong><a href="https://github.com/ssid1998/gist">gist</a></strong> — Audio-only macOS meeting notetaker.<br>
+        On-device Whisper/MLX transcription, transcript-linked notes, and read-only MCP access.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ssid1998/holen">
+        <img src="https://raw.githubusercontent.com/ssid1998/holen/main/assets/holen-dark.png" alt="holen download manager screenshot" />
+      </a>
+      <p align="center">
+        <strong><a href="https://github.com/ssid1998/holen">holen</a></strong> — Smart macOS download manager &amp; organizer.<br>
+        Offline-first rules, previewed Folder Tidy with Undo, MV3 extension, and optional Apple Intelligence.
+      </p>
+    </td>
+  </tr>
+</table>
 
-- [CPI Forecasting Germany](https://github.com/ssid1998/CPI-Forecasting-Germany)  
-  Forecasts Germany's Consumer Price Index with ARIMA, ETS, and SARIMA. Includes a Streamlit dashboard, evaluation on a 24-month holdout, and monitoring; ETS achieved the strongest results.
+---
 
-- [Credit Risk Time Series](https://github.com/ssid1998/credit-risk-time-series)  
-  Time-series modeling for financial risk prediction using statistical and machine-learning approaches.
+## Selected Projects
 
-- [Banking Term Deposit Prediction](https://github.com/ssid1998/banking-term-deposit-prediction)  
-  Classification model for predicting customer subscription to term deposits.
+| Project | Area | What it does | Stack |
+| --- | --- | --- | --- |
+| [**LocalLingo**](https://github.com/ssid1998/LocalLingo) | Applied AI | Local German voice tutor combining speech recognition, LLM feedback, TTS, and SQLite progress tracking. | Python · Ollama · SQLite |
+| [**gist**](https://github.com/ssid1998/gist) | Applied AI / MCP | Joins calls audio-only, transcribes locally with Whisper/MLX, links notes to transcripts, exposes read-only MCP. | SwiftUI · Docker · MLX · MCP |
+| [**holen**](https://github.com/ssid1998/holen) | macOS App / Tools | Multi-connection download manager + Downloads organizer with Undo journal, CLI, and Chromium extension. | SwiftUI · JS (MV3) · CLI |
+| [**BetterPrompt**](https://github.com/ssid1998/BetterPrompt) | Prompt Tooling | Tooling to review, evaluate, and improve AI prompts. | Python · LLMs |
+| [**CPI Forecasting Germany**](https://github.com/ssid1998/CPI-Forecasting-Germany) | Finance / Time Series | Forecasts Germany's CPI with ARIMA, ETS, and SARIMA on a 24-month holdout with Streamlit monitoring. | Python · statsmodels · Streamlit |
+| [**Credit Risk Time Series**](https://github.com/ssid1998/credit-risk-time-series) | Risk Analytics | Statistical and machine-learning time-series modeling for credit risk prediction. | Python · scikit-learn |
+| [**Banking Term Deposit Prediction**](https://github.com/ssid1998/banking-term-deposit-prediction) | Finance / ML | Classification models predicting customer subscription to banking term deposits. | Python · scikit-learn |
+| [**Strava Analytics + Local AI**](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant) | Local AI | Local AI assistant for exploring personal activity data and generating training insights. | Python · Local LLM |
+| [**Jetson License Plate System**](https://github.com/ssid1998/jetson-license-plate-entry-exit-system) | Edge AI / CV | Automated vehicle entry–exit analytics using YOLOv8 and TensorRT on Jetson Nano. | Python · YOLOv8 · TensorRT |
 
-### Applied AI systems and research
-
-- **DocSense** *(published research, 2025)*  
-  AI tool for natural-language Q&A and summarization across documents, spreadsheets, CSV data, and YouTube videos. Second author, *Communications on Applied Nonlinear Analysis*, Vol. 32, No. 9s (2025).
-
-- [LocalLingo](https://github.com/ssid1998/LocalLingo)  
-  Local German voice tutor combining speech recognition, LLM-powered feedback, text-to-speech, and SQLite progress tracking.
-
-- [gist](https://github.com/ssid1998/gist)  
-  Local macOS meeting notetaker that joins calls audio-only, transcribes on-device with Whisper/MLX, generates transcript-linked summaries, decisions, and actions, and exposes a read-only MCP server.
-
-- [Strava Analytics with Local AI Assistant](https://github.com/ssid1998/Strava-Analytics-with-Local-AI-Assistant)  
-  Fitness analytics with a local AI assistant for exploring activity data and generating insights.
-
-### Shipped apps and developer tools
-
-- [holen](https://github.com/ssid1998/holen)  
-  Smart macOS download manager and Downloads organizer (SwiftUI + Manifest V3 browser extension + CLI) with offline-first routing rules, undo journaling, and optional on-device Apple Intelligence.
-
-- [BetterPrompt](https://github.com/ssid1998/BetterPrompt)  
-  Tooling to review and improve AI prompts.
-
-### Edge AI and computer vision
-
-- [Jetson License Plate Entry–Exit System](https://github.com/ssid1998/jetson-license-plate-entry-exit-system)  
-  Vehicle entry–exit analytics using YOLOv8, TensorRT, and Jetson Nano.
-
-## Tech stack
-
-Python · SQL · Swift · JavaScript · pandas · scikit-learn · statsmodels · Streamlit · Plotly · Ollama · Whisper/MLX · RAG · MCP · YOLOv8 · TensorRT · SAP S/4HANA
-
-## Currently exploring
-
-- Multi-step agentic workflows, automated pipelines, and evaluation loops
-- Local-first AI tools for everyday productivity and analytics
-- Financial time-series forecasting and model monitoring
+---
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/ssid1998/)
-- hiressid@gmail.com
+- **LinkedIn:** [linkedin.com/in/ssid1998](https://www.linkedin.com/in/ssid1998/)
+- **Email:** hiressid@gmail.com
